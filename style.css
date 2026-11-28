@@ -1,0 +1,447 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f4f6;
+    color: #111111;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-bottom: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 70px;
+    gap: 24px;
+}
+
+.logo img {
+    display: block;
+    width: 100px;
+}
+
+.header-links {
+    display: flex;
+    gap: 54px;
+    font-size: 20px;
+}
+
+.publish-button {
+    width: 188px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+.blue-button, .gray-button, .white-button {
+    display: block;
+    padding: 13px 18px;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: center;
+}
+
+.blue-button {
+    background-color: #007aff;
+    color: white;
+}
+
+.gray-button {
+    background-color: #f4f4f6;
+    color: #181818;
+    border-color: #d3d3d8;
+}
+
+.white-button {
+    background-color: #fafafa;
+    color: #111111;
+    font-size: 20px;
+    padding: 10px 22px;
+}
+
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 13px 0 23px;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.breadcrumbs a {
+    color: #47474e;
+}
+
+.mobile-title {
+    display: none;
+}
+
+.job-card, .reply-card, .company-card, .description {
+    background-color: #fafafa;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 3px 5px #0000000d;
+}
+
+
+.job-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 240px;
+}
+
+.company-name {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 60px;
+    line-height: 1.08;
+}
+
+.job-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: auto;
+    padding-top: 32px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.tags span {
+    padding: 6px 20px;
+    border-radius: 13px;
+    background-color: #007aff;
+    color: white;
+    font-size: 32px;
+    white-space: nowrap;
+}
+
+.date {
+    font-size: 18px;
+}
+
+.content {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.left-column {
+    width: 32%;
+    flex-shrink: 0;
+}
+
+.reply-card {
+    margin-bottom: 24px;
+}
+
+.reply-card h2 {
+    margin-bottom: 18px;
+    font-size: 26px;
+}
+
+.reply-card button {
+    width: 100%;
+    margin-top: 10px;
+}
+.company-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.company-header img {
+    width: 60px;
+    height: 60px;
+}
+
+.company-header h2 {
+    font-size: 30px;
+}
+
+.company-card p {
+    margin: 12px 0 18px;
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.description {
+    flex: 1;
+    min-width: 0;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.text-block {
+    margin-bottom: 36px;
+}
+
+.description h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #2a2a2c;
+}
+
+.description ul {
+    margin: 0;
+    padding-left: 27px;
+}
+
+.description li {
+    margin-bottom: 16px;
+}
+
+.description li:last-child {
+    margin-bottom: 0;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    min-height: 282px;
+    margin-top: 12px;
+    padding: 48px;
+    border-radius: 24px;
+    background-color: #272729;
+    color: #fafafa;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 50%;
+    padding-right: 24px;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    width: 50%;
+    font-size: 24px;
+}
+
+.footer-links button {
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font-size: 24px;
+}
+
+.copyright {
+    width: 100%;
+    margin-top: 4px;
+    font-size: 20px;
+}
+
+
+@media (max-width: 900px) {
+    body {
+        background-color: white;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .header {
+        align-items: flex-start;
+        min-height: 58px;
+        padding-top: 6px;
+        gap: 16px;
+    }
+
+    .logo img {
+        width: 92px;
+        margin-top: 6px;
+    }
+
+    .header-links, .publish-button {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+        flex: 1;
+    }
+
+    .mobile-menu summary {
+        width: 44px;
+        height: 44px;
+        margin-left: auto;
+        border-radius: 12px;
+        background-color: #f4f4f6;
+        font-size: 24px;
+        line-height: 44px;
+        text-align: center;
+        list-style: none;
+        cursor: pointer;
+    }
+
+    .mobile-menu summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .menu-links {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 12px;
+        background-color: #fafafa;
+        font-size: 18px;
+    }
+
+    .breadcrumbs {
+        gap: 8px 12px;
+        padding: 10px 0 12px;
+        line-height: 25px;
+    }
+
+    .desktop-title {
+        display: none;
+    }
+
+    .mobile-title {
+        display: block;
+        width: 100%;
+    }
+
+    .job-card, .reply-card, .company-card, .description {
+        padding: 12px;
+        border-radius: 14px;
+    }
+
+    h1 {
+        font-size: 24px;
+        line-height: 1;
+    }
+
+    .job-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .tags {
+        gap: 8px;
+    }
+
+    .tags span {
+        padding: 7px 20px;
+        font-size: 16px;
+    }
+
+    .date {
+        font-size: 14px;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .left-column {
+        width: 100%;
+    }
+
+    .reply-card {
+        margin-bottom: 12px;
+    }
+
+    .reply-card h2 {
+        margin-bottom: 20px;
+        font-size: 30px;
+    }
+
+    .company-header h2 {
+        font-size: 28px;
+    }
+
+    .description {
+        width: 100%;
+        padding: 24px 12px;
+    }
+
+    .footer {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        min-height: 546px;
+        margin-top: 24px;
+        padding: 12px;
+        border-radius: 14px;
+    }
+
+    .footer-left {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .white-button {
+        padding: 10px;
+    }
+
+    .footer-links {
+        width: 100%;
+        margin-top: 96px;
+        gap: 27px;
+    }
+
+    .copyright {
+        margin-top: auto;
+        padding-top: 60px;
+    }
+}
